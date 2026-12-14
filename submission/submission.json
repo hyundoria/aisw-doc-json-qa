@@ -1,0 +1,17 @@
+{
+  "student_id": "202202496",
+  "name": "이현석",
+  "dla": {
+    "start_model": "yolo11n.pt (Ultralytics, COCO)",
+    "weights": "weights/dla/"
+  },
+  "ocr": {
+    "start_model": "EasyOCR korean_g2 (CRNN) + CRAFT",
+    "weights": "weights/ocr/"
+  },
+  "agent": {
+    "base_model": "Qwen/Qwen3-0.6B",
+    "adapter": "weights/agent/"
+  },
+  "note": "시작 모델은 과제 규정 안에서만. 이미지는 Qwen에 넣지 않는다(텍스트 전용)."
+}

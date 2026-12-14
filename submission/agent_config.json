@@ -1,0 +1,4 @@
+{
+ "task1": {"enable_thinking": false, "do_sample": false, "max_new_tokens": 8192, "batch_size": 8, "retries": 5, "retry_temperature": 0.7, "base_tool_calls": false},
+ "qa":    {"enable_thinking": false, "do_sample": false, "max_new_tokens": 256, "batch_size": 8, "retries": 5, "retry_temperature": 0.7, "qa_strict": true}
+}
